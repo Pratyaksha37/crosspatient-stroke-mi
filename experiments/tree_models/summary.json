@@ -1,0 +1,81 @@
+{
+  "logistic_regression": {
+    "mean": 0.5447,
+    "median": 0.55,
+    "sd": 0.0844,
+    "ci95": [
+      0.5207,
+      0.5686
+    ],
+    "min": 0.35,
+    "max": 0.725,
+    "wilcoxon_vs_0.5_p_one_sided": 0.0003121311635959147,
+    "n_patients_ge_0.65": 8,
+    "mean_train_bacc": 0.75
+  },
+  "random_forest_unlimited": {
+    "mean": 0.5149,
+    "median": 0.525,
+    "sd": 0.0785,
+    "ci95": [
+      0.492,
+      0.5367
+    ],
+    "min": 0.3,
+    "max": 0.65,
+    "wilcoxon_vs_0.5_p_one_sided": 0.052165210350028794,
+    "n_patients_ge_0.65": 0,
+    "mean_train_bacc": 1.0,
+    "vs_logistic_mean_diff": -0.0298,
+    "vs_logistic_wilcoxon_p": 0.007869249174588134
+  },
+  "random_forest_leaf20": {
+    "mean": 0.5399,
+    "median": 0.55,
+    "sd": 0.0788,
+    "ci95": [
+      0.5176,
+      0.5622
+    ],
+    "min": 0.4,
+    "max": 0.7,
+    "wilcoxon_vs_0.5_p_one_sided": 0.0005043938355405265,
+    "n_patients_ge_0.65": 5,
+    "mean_train_bacc": 0.9998,
+    "vs_logistic_mean_diff": -0.0048,
+    "vs_logistic_wilcoxon_p": 0.8946632823890895
+  },
+  "gradient_boosting_default": {
+    "mean": 0.5207,
+    "median": 0.525,
+    "sd": 0.0806,
+    "ci95": [
+      0.4973,
+      0.5436
+    ],
+    "min": 0.275,
+    "max": 0.725,
+    "wilcoxon_vs_0.5_p_one_sided": 0.025904880655793158,
+    "n_patients_ge_0.65": 3,
+    "mean_train_bacc": 1.0,
+    "vs_logistic_mean_diff": -0.0239,
+    "vs_logistic_wilcoxon_p": 0.12836950115113374
+  },
+  "gradient_boosting_regularised": {
+    "mean": 0.5271,
+    "median": 0.525,
+    "sd": 0.0714,
+    "ci95": [
+      0.508,
+      0.5479
+    ],
+    "min": 0.4,
+    "max": 0.75,
+    "wilcoxon_vs_0.5_p_one_sided": 0.006176696153539263,
+    "n_patients_ge_0.65": 3,
+    "mean_train_bacc": 0.9782,
+    "vs_logistic_mean_diff": -0.0176,
+    "vs_logistic_wilcoxon_p": 0.15373020503389118
+  },
+  "runtime_seconds": 143
+}

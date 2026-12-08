@@ -1,0 +1,163 @@
+{
+  "data": {
+    "trials": 1880,
+    "patients": 47,
+    "trials_per_patient": 40,
+    "label_order": "strictly alternating L/R",
+    "single_patient_chance_upper_95": "about 0.65 (binomial, 40 trials)"
+  },
+  "physiology_mu_lateralisation": {
+    "patients_with_expected_sign": 24,
+    "n": 47,
+    "sign_binomial_p_one_sided": 0.4999999999999999,
+    "wilcoxon_p_one_sided_less": 0.3128621051308116
+  },
+  "within_patient_permutation": {
+    "patients_p_lt_0.05": 7,
+    "expected_by_chance": 2.35,
+    "binomial_p_of_that_count": 0.008446626867823914,
+    "mean_null": 0.4962
+  },
+  "methods": {
+    "within_ts_lr": {
+      "mean": 0.5297,
+      "median": 0.5125,
+      "sd": 0.1184,
+      "ci95": [
+        0.4973,
+        0.5638
+      ],
+      "min": 0.295,
+      "max": 0.78,
+      "wilcoxon_vs_0.5_p_one_sided": 0.10597961769837383,
+      "n_patients_ge_0.65": 7
+    },
+    "within_csp_lda": {
+      "mean": 0.5096,
+      "median": 0.495,
+      "sd": 0.1081,
+      "ci95": [
+        0.4799,
+        0.5414
+      ],
+      "min": 0.3575,
+      "max": 0.795,
+      "wilcoxon_vs_0.5_p_one_sided": 0.5586431373290008,
+      "n_patients_ge_0.65": 6
+    },
+    "within_bp_lr": {
+      "mean": 0.5342,
+      "median": 0.5325,
+      "sd": 0.1109,
+      "ci95": [
+        0.5029,
+        0.5658
+      ],
+      "min": 0.2775,
+      "max": 0.735,
+      "wilcoxon_vs_0.5_p_one_sided": 0.007967288347550998,
+      "n_patients_ge_0.65": 7
+    },
+    "chrono_first_to_second_half": {
+      "mean": 0.5447,
+      "median": 0.55,
+      "sd": 0.119,
+      "ci95": [
+        0.5117,
+        0.5777
+      ],
+      "min": 0.25,
+      "max": 0.85,
+      "wilcoxon_vs_0.5_p_one_sided": 0.005296299853783279,
+      "n_patients_ge_0.65": 7
+    },
+    "loso_ts_lr_raw": {
+      "mean": 0.5266,
+      "median": 0.5,
+      "sd": 0.0706,
+      "ci95": [
+        0.5069,
+        0.5468
+      ],
+      "min": 0.325,
+      "max": 0.675,
+      "wilcoxon_vs_0.5_p_one_sided": 0.00454883509386757,
+      "n_patients_ge_0.65": 4
+    },
+    "loso_ts_lr_recentred": {
+      "mean": 0.5447,
+      "median": 0.55,
+      "sd": 0.0844,
+      "ci95": [
+        0.5207,
+        0.5686
+      ],
+      "min": 0.35,
+      "max": 0.725,
+      "wilcoxon_vs_0.5_p_one_sided": 0.0003121311635959147,
+      "n_patients_ge_0.65": 8
+    },
+    "loso_csp_lda_raw": {
+      "mean": 0.4968,
+      "median": 0.5,
+      "sd": 0.0518,
+      "ci95": [
+        0.483,
+        0.5117
+      ],
+      "min": 0.4,
+      "max": 0.7,
+      "wilcoxon_vs_0.5_p_one_sided": 0.7249925560422038,
+      "n_patients_ge_0.65": 1
+    },
+    "loso_csp_lda_recentred": {
+      "mean": 0.4968,
+      "median": 0.5,
+      "sd": 0.0652,
+      "ci95": [
+        0.4782,
+        0.5149
+      ],
+      "min": 0.35,
+      "max": 0.625,
+      "wilcoxon_vs_0.5_p_one_sided": 0.5362942192846447,
+      "n_patients_ge_0.65": 0
+    },
+    "loso_bp_lr_raw": {
+      "mean": 0.5122,
+      "median": 0.525,
+      "sd": 0.0634,
+      "ci95": [
+        0.4947,
+        0.5303
+      ],
+      "min": 0.4,
+      "max": 0.65,
+      "wilcoxon_vs_0.5_p_one_sided": 0.11296667219381329,
+      "n_patients_ge_0.65": 1
+    },
+    "loso_bp_lr_patient_z": {
+      "mean": 0.5176,
+      "median": 0.525,
+      "sd": 0.091,
+      "ci95": [
+        0.4931,
+        0.5436
+      ],
+      "min": 0.375,
+      "max": 0.8,
+      "wilcoxon_vs_0.5_p_one_sided": 0.12949143370844707,
+      "n_patients_ge_0.65": 3
+    }
+  },
+  "loso_group_permutation": {
+    "method": "loso_ts_lr_recentred",
+    "note": "method picked as best LOSO mean, so this p-value is optimistic",
+    "observed_mean_bacc": 0.5446808510638298,
+    "null_mean": 0.4999308510638298,
+    "null_95th": 0.5224734042553192,
+    "p": 0.004975124378109453,
+    "n_perm": 200
+  },
+  "runtime_seconds": 2853
+}
