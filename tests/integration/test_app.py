@@ -13,7 +13,9 @@ def test_app_empty_and_prediction(eeg, config, tmp_path, monkeypatch):
     monkeypatch.setenv("BCI_RESULTS_DIR", str(tmp_path))
     app = AppTest.from_file(str(ROOT / "app/streamlit_app.py"), default_timeout=30).run()
     assert not app.exception
-    assert any("No trained models" in x.value for x in app.info)
+    # Without models the app falls back to the results-only view (no live replay tab).
+    assert "Live replay" not in [t.label for t in app.tabs]
+    assert any("Live trial replay is available" in x.value for x in app.caption)
     folder = tmp_path / "fixture"
     folder.mkdir()
     spec = specifications()[0]
@@ -41,7 +43,8 @@ def test_app_empty_and_prediction(eeg, config, tmp_path, monkeypatch):
     app = AppTest.from_file(str(ROOT / "app/streamlit_app.py"), default_timeout=30).run()
     assert not app.exception
     patient_box = next(x for x in app.selectbox if x.label == "Held-out patient")
-    assert patient_box.options == ["subject-4"]
-    app.button[0].click().run()
+    assert patient_box.options == ["Patient 4"]
+    next(b for b in app.button if b.label == "Predict intended hand").click().run()
     assert not app.exception
-    assert any(x.value in {"LEFT HAND", "RIGHT HAND"} for x in app.subheader)
+    cards = [x.value for x in app.markdown if 'class="result"' in x.value]
+    assert cards and ("Left hand" in cards[0] or "Right hand" in cards[0])
