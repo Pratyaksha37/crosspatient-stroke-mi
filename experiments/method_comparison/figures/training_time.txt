@@ -1,0 +1,1 @@
+Measured wall-clock time; includes inner search and outer refit, excludes download and plotting.

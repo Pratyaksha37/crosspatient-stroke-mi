@@ -1,0 +1,1 @@
+Each distribution contains actual held-out patient scores; boxes are descriptive, not confidence intervals.

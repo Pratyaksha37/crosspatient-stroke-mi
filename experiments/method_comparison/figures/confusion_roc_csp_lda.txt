@@ -1,0 +1,1 @@
+Out-of-fold trials only. Fold decision scores may have different scales; pooled ROC is descriptive.

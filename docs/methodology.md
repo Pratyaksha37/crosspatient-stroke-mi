@@ -1,0 +1,15 @@
+# Methodology and leakage prevention
+
+The unit of generalization is the patient. `LeaveOneGroupOut` holds out every trial from one patient; `GroupKFold` subdivides only the remaining patients. Split validators require disjoint identities and both classes. At least three patients are required for nested evaluation.
+
+Each outer fold creates a fresh pipeline. Inside the inner search, a clone fits CSP, covariance/tangent reference, scaler, selector and classifier on the inner training patients. Inner validation chooses settings by balanced accuracy. The selected pipeline then refits on all outer-training patients and predicts the unseen outer patient. The test verifies actual preprocessing-fit scopes during GridSearchCV, not only the splitter's abstract indices.
+
+Epoch extraction, fixed filtering and fixed resampling do not learn population statistics. They are applied independently to each trial and cached once per required band representation before grouped CV. The cache uses float32, which is more precise than the released EDF quantization; MNE CSP receives float64 views. A verified inference wrapper serializes the same fixed operations with every fold model, so raw-trial prediction cannot omit them. The optimized and original QUICK implementations produced identical class predictions, with a maximum absolute decision-score difference of 0.000258. Zero-phase filtering uses later samples within that trial and is appropriate only for offline replay. Odd-reflection padding avoids borrowing neighboring trials but can bias edge estimates. No global standardization or learned artifact model occurs before splitting.
+
+FBCSP receives broadband resampled epochs. Separate band-specific CSPs are fit inside folds. TangentSpace keeps `tsupdate=False`, preventing test-patient adaptation. Selectors and scales never see the held-out patient during fitting. Scaling precedes selection so L1 coefficient magnitudes have meaningful comparable units.
+
+The saved outer-fold model names its excluded patient and training IDs. Its inference API accepts only signal arrays with a strict channel/sample-rate/shape contract. The app chooses trials only from the excluded patient and reads the ground truth after prediction.
+
+Potential remaining biases: duplicate/related recordings (known ones excluded), shared recording protocols, source preprocessing, confounded class order, video content, unequal noise, repeated exploratory comparisons, and choosing future models after viewing outer scores. A final winner selected on this table needs new independent validation; its same scores are not an unbiased model-selection estimate.
+
+No calibrated probability is claimed. LR/LDA probability outputs are not assumed calibrated under patient shift. SVM `probability=False` avoids its internal trial-level calibration CV. Proper calibration would require additional patient-disjoint validation inside the outer training boundary, plus assessment on independent patients; it is deliberately outside this version's claims.

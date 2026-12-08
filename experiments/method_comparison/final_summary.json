@@ -1,0 +1,546 @@
+{
+  "band_beta": {
+    "patient_balanced_accuracy": {
+      "mean": 0.501595744680851,
+      "std": 0.060882159725185174,
+      "median": 0.5,
+      "min": 0.3,
+      "max": 0.65,
+      "iqr": 0.04999999999999999,
+      "n": 47
+    },
+    "pooled_trial_metrics": {
+      "accuracy": 0.5015957446808511,
+      "balanced_accuracy": 0.501595744680851,
+      "precision": 0.5014084507042254,
+      "recall": 0.5680851063829787,
+      "f1": 0.5326683291770573,
+      "left_recall": 0.4351063829787234,
+      "right_recall": 0.5680851063829787,
+      "roc_auc": 0.5005692621095519,
+      "confusion_matrix": [
+        [
+          409,
+          531
+        ],
+        [
+          406,
+          534
+        ]
+      ]
+    },
+    "mean_training_seconds": 0.9995163316377735
+  },
+  "band_combined": {
+    "patient_balanced_accuracy": {
+      "mean": 0.5090425531914895,
+      "std": 0.049843650089144396,
+      "median": 0.5,
+      "min": 0.4,
+      "max": 0.6499999999999999,
+      "iqr": 0.07500000000000007,
+      "n": 47
+    },
+    "pooled_trial_metrics": {
+      "accuracy": 0.5090425531914894,
+      "balanced_accuracy": 0.5090425531914894,
+      "precision": 0.5084915084915085,
+      "recall": 0.5414893617021277,
+      "f1": 0.5244719216898506,
+      "left_recall": 0.4765957446808511,
+      "right_recall": 0.5414893617021277,
+      "roc_auc": 0.505318017202354,
+      "confusion_matrix": [
+        [
+          448,
+          492
+        ],
+        [
+          431,
+          509
+        ]
+      ]
+    },
+    "mean_training_seconds": 0.9169886745741601
+  },
+  "band_mu": {
+    "patient_balanced_accuracy": {
+      "mean": 0.5106382978723404,
+      "std": 0.06588541619057282,
+      "median": 0.5,
+      "min": 0.375,
+      "max": 0.65,
+      "iqr": 0.07500000000000007,
+      "n": 47
+    },
+    "pooled_trial_metrics": {
+      "accuracy": 0.5106382978723404,
+      "balanced_accuracy": 0.5106382978723404,
+      "precision": 0.5098425196850394,
+      "recall": 0.551063829787234,
+      "f1": 0.5296523517382413,
+      "left_recall": 0.4702127659574468,
+      "right_recall": 0.551063829787234,
+      "roc_auc": 0.5088456315074694,
+      "confusion_matrix": [
+        [
+          442,
+          498
+        ],
+        [
+          422,
+          518
+        ]
+      ]
+    },
+    "mean_training_seconds": 0.970118528340189
+  },
+  "csp_lda": {
+    "patient_balanced_accuracy": {
+      "mean": 0.5090425531914895,
+      "std": 0.049843650089144396,
+      "median": 0.5,
+      "min": 0.4,
+      "max": 0.6499999999999999,
+      "iqr": 0.07500000000000007,
+      "n": 47
+    },
+    "pooled_trial_metrics": {
+      "accuracy": 0.5090425531914894,
+      "balanced_accuracy": 0.5090425531914894,
+      "precision": 0.5084915084915085,
+      "recall": 0.5414893617021277,
+      "f1": 0.5244719216898506,
+      "left_recall": 0.4765957446808511,
+      "right_recall": 0.5414893617021277,
+      "roc_auc": 0.505318017202354,
+      "confusion_matrix": [
+        [
+          448,
+          492
+        ],
+        [
+          431,
+          509
+        ]
+      ]
+    },
+    "mean_training_seconds": 1.0367846019997045
+  },
+  "csp_linear_svm": {
+    "patient_balanced_accuracy": {
+      "mean": 0.5095744680851063,
+      "std": 0.050420296413961944,
+      "median": 0.5,
+      "min": 0.4,
+      "max": 0.6499999999999999,
+      "iqr": 0.07500000000000007,
+      "n": 47
+    },
+    "pooled_trial_metrics": {
+      "accuracy": 0.5095744680851064,
+      "balanced_accuracy": 0.5095744680851064,
+      "precision": 0.5089285714285714,
+      "recall": 0.5457446808510639,
+      "f1": 0.526694045174538,
+      "left_recall": 0.4734042553191489,
+      "right_recall": 0.5457446808510639,
+      "roc_auc": 0.5050294250792213,
+      "confusion_matrix": [
+        [
+          445,
+          495
+        ],
+        [
+          427,
+          513
+        ]
+      ]
+    },
+    "mean_training_seconds": 0.9974147119784438
+  },
+  "csp_logistic": {
+    "patient_balanced_accuracy": {
+      "mean": 0.5090425531914894,
+      "std": 0.05223939769561254,
+      "median": 0.5,
+      "min": 0.4,
+      "max": 0.6499999999999999,
+      "iqr": 0.07500000000000007,
+      "n": 47
+    },
+    "pooled_trial_metrics": {
+      "accuracy": 0.5090425531914894,
+      "balanced_accuracy": 0.5090425531914894,
+      "precision": 0.5084577114427861,
+      "recall": 0.5436170212765957,
+      "f1": 0.5254498714652956,
+      "left_recall": 0.474468085106383,
+      "right_recall": 0.5436170212765957,
+      "roc_auc": 0.5050090538705296,
+      "confusion_matrix": [
+        [
+          446,
+          494
+        ],
+        [
+          429,
+          511
+        ]
+      ]
+    },
+    "mean_training_seconds": 1.0360202491065138
+  },
+  "csp_rbf_svm": {
+    "patient_balanced_accuracy": {
+      "mean": 0.5031914893617021,
+      "std": 0.06290456480908627,
+      "median": 0.5,
+      "min": 0.35000000000000003,
+      "max": 0.7,
+      "iqr": 0.050000000000000044,
+      "n": 47
+    },
+    "pooled_trial_metrics": {
+      "accuracy": 0.5031914893617021,
+      "balanced_accuracy": 0.5031914893617022,
+      "precision": 0.5036496350364964,
+      "recall": 0.44042553191489364,
+      "f1": 0.4699205448354143,
+      "left_recall": 0.5659574468085107,
+      "right_recall": 0.44042553191489364,
+      "roc_auc": 0.5104187415119964,
+      "confusion_matrix": [
+        [
+          532,
+          408
+        ],
+        [
+          526,
+          414
+        ]
+      ]
+    },
+    "mean_training_seconds": 1.0360963333186326
+  },
+  "features_csp": {
+    "patient_balanced_accuracy": {
+      "mean": 0.5090425531914894,
+      "std": 0.05223939769561254,
+      "median": 0.5,
+      "min": 0.4,
+      "max": 0.6499999999999999,
+      "iqr": 0.07500000000000007,
+      "n": 47
+    },
+    "pooled_trial_metrics": {
+      "accuracy": 0.5090425531914894,
+      "balanced_accuracy": 0.5090425531914894,
+      "precision": 0.5084577114427861,
+      "recall": 0.5436170212765957,
+      "f1": 0.5254498714652956,
+      "left_recall": 0.474468085106383,
+      "right_recall": 0.5436170212765957,
+      "roc_auc": 0.5050090538705296,
+      "confusion_matrix": [
+        [
+          446,
+          494
+        ],
+        [
+          429,
+          511
+        ]
+      ]
+    },
+    "mean_training_seconds": 0.8641831286174451
+  },
+  "features_fbcsp": {
+    "patient_balanced_accuracy": {
+      "mean": 0.503723404255319,
+      "std": 0.07589658356510368,
+      "median": 0.5,
+      "min": 0.325,
+      "max": 0.65,
+      "iqr": 0.10000000000000009,
+      "n": 47
+    },
+    "pooled_trial_metrics": {
+      "accuracy": 0.5037234042553191,
+      "balanced_accuracy": 0.5037234042553191,
+      "precision": 0.5036958817317846,
+      "recall": 0.5074468085106383,
+      "f1": 0.505564387917329,
+      "left_recall": 0.5,
+      "right_recall": 0.5074468085106383,
+      "roc_auc": 0.4987415119963785,
+      "confusion_matrix": [
+        [
+          470,
+          470
+        ],
+        [
+          463,
+          477
+        ]
+      ]
+    },
+    "mean_training_seconds": 15.472071238446974
+  },
+  "features_riemannian": {
+    "patient_balanced_accuracy": {
+      "mean": 0.5180851063829788,
+      "std": 0.06689993494090357,
+      "median": 0.5249999999999999,
+      "min": 0.275,
+      "max": 0.625,
+      "iqr": 0.07500000000000001,
+      "n": 47
+    },
+    "pooled_trial_metrics": {
+      "accuracy": 0.5180851063829788,
+      "balanced_accuracy": 0.5180851063829788,
+      "precision": 0.5183585313174947,
+      "recall": 0.5106382978723404,
+      "f1": 0.5144694533762058,
+      "left_recall": 0.5255319148936171,
+      "right_recall": 0.5106382978723404,
+      "roc_auc": 0.5377716161158895,
+      "confusion_matrix": [
+        [
+          494,
+          446
+        ],
+        [
+          460,
+          480
+        ]
+      ]
+    },
+    "mean_training_seconds": 1.4907872287243509
+  },
+  "selection_anova": {
+    "patient_balanced_accuracy": {
+      "mean": 0.4914893617021276,
+      "std": 0.07228352158730218,
+      "median": 0.5,
+      "min": 0.32499999999999996,
+      "max": 0.65,
+      "iqr": 0.07500000000000001,
+      "n": 47
+    },
+    "pooled_trial_metrics": {
+      "accuracy": 0.49148936170212765,
+      "balanced_accuracy": 0.49148936170212765,
+      "precision": 0.4930313588850174,
+      "recall": 0.6021276595744681,
+      "f1": 0.5421455938697318,
+      "left_recall": 0.38085106382978723,
+      "right_recall": 0.6021276595744681,
+      "roc_auc": 0.47930624717066544,
+      "confusion_matrix": [
+        [
+          358,
+          582
+        ],
+        [
+          374,
+          566
+        ]
+      ]
+    },
+    "mean_training_seconds": 12.290806959191073
+  },
+  "selection_l1": {
+    "patient_balanced_accuracy": {
+      "mean": 0.48723404255319164,
+      "std": 0.059406562646532664,
+      "median": 0.5,
+      "min": 0.35,
+      "max": 0.6,
+      "iqr": 0.07500000000000001,
+      "n": 47
+    },
+    "pooled_trial_metrics": {
+      "accuracy": 0.48723404255319147,
+      "balanced_accuracy": 0.48723404255319147,
+      "precision": 0.4878048780487805,
+      "recall": 0.5106382978723404,
+      "f1": 0.498960498960499,
+      "left_recall": 0.46382978723404256,
+      "right_recall": 0.5106382978723404,
+      "roc_auc": 0.48897691263014936,
+      "confusion_matrix": [
+        [
+          436,
+          504
+        ],
+        [
+          460,
+          480
+        ]
+      ]
+    },
+    "mean_training_seconds": 11.390079757085218
+  },
+  "selection_mi": {
+    "patient_balanced_accuracy": {
+      "mean": 0.5079787234042554,
+      "std": 0.05923112040491748,
+      "median": 0.5,
+      "min": 0.375,
+      "max": 0.7,
+      "iqr": 0.050000000000000044,
+      "n": 47
+    },
+    "pooled_trial_metrics": {
+      "accuracy": 0.5079787234042553,
+      "balanced_accuracy": 0.5079787234042553,
+      "precision": 0.5080906148867314,
+      "recall": 0.5010638297872341,
+      "f1": 0.5045527584359936,
+      "left_recall": 0.5148936170212766,
+      "right_recall": 0.5010638297872341,
+      "roc_auc": 0.4997668628338614,
+      "confusion_matrix": [
+        [
+          484,
+          456
+        ],
+        [
+          469,
+          471
+        ]
+      ]
+    },
+    "mean_training_seconds": 10.251900340468056
+  },
+  "selection_model": {
+    "patient_balanced_accuracy": {
+      "mean": 0.502127659574468,
+      "std": 0.0635947143760961,
+      "median": 0.5,
+      "min": 0.4,
+      "max": 0.675,
+      "iqr": 0.07500000000000001,
+      "n": 47
+    },
+    "pooled_trial_metrics": {
+      "accuracy": 0.502127659574468,
+      "balanced_accuracy": 0.5021276595744681,
+      "precision": 0.5024570024570024,
+      "recall": 0.4351063829787234,
+      "f1": 0.4663625997719498,
+      "left_recall": 0.5691489361702128,
+      "right_recall": 0.4351063829787234,
+      "roc_auc": 0.5051607062019012,
+      "confusion_matrix": [
+        [
+          535,
+          405
+        ],
+        [
+          531,
+          409
+        ]
+      ]
+    },
+    "mean_training_seconds": 11.104989455638366
+  },
+  "selection_none": {
+    "patient_balanced_accuracy": {
+      "mean": 0.503723404255319,
+      "std": 0.07589658356510368,
+      "median": 0.5,
+      "min": 0.325,
+      "max": 0.65,
+      "iqr": 0.10000000000000009,
+      "n": 47
+    },
+    "pooled_trial_metrics": {
+      "accuracy": 0.5037234042553191,
+      "balanced_accuracy": 0.5037234042553191,
+      "precision": 0.5036958817317846,
+      "recall": 0.5074468085106383,
+      "f1": 0.505564387917329,
+      "left_recall": 0.5,
+      "right_recall": 0.5074468085106383,
+      "roc_auc": 0.4987415119963785,
+      "confusion_matrix": [
+        [
+          470,
+          470
+        ],
+        [
+          463,
+          477
+        ]
+      ]
+    },
+    "mean_training_seconds": 10.215374111723305
+  },
+  "tuning_default": {
+    "patient_balanced_accuracy": {
+      "mean": 0.5090425531914894,
+      "std": 0.05223939769561254,
+      "median": 0.5,
+      "min": 0.4,
+      "max": 0.6499999999999999,
+      "iqr": 0.07500000000000007,
+      "n": 47
+    },
+    "pooled_trial_metrics": {
+      "accuracy": 0.5090425531914894,
+      "balanced_accuracy": 0.5090425531914894,
+      "precision": 0.5084577114427861,
+      "recall": 0.5436170212765957,
+      "f1": 0.5254498714652956,
+      "left_recall": 0.474468085106383,
+      "right_recall": 0.5436170212765957,
+      "roc_auc": 0.5050090538705296,
+      "confusion_matrix": [
+        [
+          446,
+          494
+        ],
+        [
+          429,
+          511
+        ]
+      ]
+    },
+    "mean_training_seconds": 1.1523742083194752
+  },
+  "tuning_nested": {
+    "patient_balanced_accuracy": {
+      "mean": 0.5085106382978724,
+      "std": 0.060405467770229544,
+      "median": 0.5,
+      "min": 0.275,
+      "max": 0.6000000000000001,
+      "iqr": 0.04999999999999993,
+      "n": 47
+    },
+    "pooled_trial_metrics": {
+      "accuracy": 0.5085106382978724,
+      "balanced_accuracy": 0.5085106382978724,
+      "precision": 0.5084388185654009,
+      "recall": 0.5127659574468085,
+      "f1": 0.510593220338983,
+      "left_recall": 0.5042553191489362,
+      "right_recall": 0.5127659574468085,
+      "roc_auc": 0.5051109099139882,
+      "confusion_matrix": [
+        [
+          474,
+          466
+        ],
+        [
+          458,
+          482
+        ]
+      ]
+    },
+    "mean_training_seconds": 17.51323755676601
+  }
+}

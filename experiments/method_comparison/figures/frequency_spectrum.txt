@@ -1,0 +1,1 @@
+Welch density for the first channel and trial.

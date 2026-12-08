@@ -1,0 +1,1 @@
+Counts after explicit validity checks; no labels inferred from class balance.

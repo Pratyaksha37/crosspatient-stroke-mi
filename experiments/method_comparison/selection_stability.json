@@ -1,0 +1,70 @@
+{
+  "band_beta": {
+    "mean_index_jaccard": 1.0,
+    "interpretation": "Index overlap only; CSP bases change between folds, not electrode importance"
+  },
+  "band_combined": {
+    "mean_index_jaccard": 1.0,
+    "interpretation": "Index overlap only; CSP bases change between folds, not electrode importance"
+  },
+  "band_mu": {
+    "mean_index_jaccard": 1.0,
+    "interpretation": "Index overlap only; CSP bases change between folds, not electrode importance"
+  },
+  "csp_lda": {
+    "mean_index_jaccard": 1.0,
+    "interpretation": "Index overlap only; CSP bases change between folds, not electrode importance"
+  },
+  "csp_linear_svm": {
+    "mean_index_jaccard": 1.0,
+    "interpretation": "Index overlap only; CSP bases change between folds, not electrode importance"
+  },
+  "csp_logistic": {
+    "mean_index_jaccard": 1.0,
+    "interpretation": "Index overlap only; CSP bases change between folds, not electrode importance"
+  },
+  "csp_rbf_svm": {
+    "mean_index_jaccard": 1.0,
+    "interpretation": "Index overlap only; CSP bases change between folds, not electrode importance"
+  },
+  "features_csp": {
+    "mean_index_jaccard": 1.0,
+    "interpretation": "Index overlap only; CSP bases change between folds, not electrode importance"
+  },
+  "features_fbcsp": {
+    "mean_index_jaccard": 1.0,
+    "interpretation": "Index overlap only; CSP bases change between folds, not electrode importance"
+  },
+  "features_riemannian": {
+    "mean_index_jaccard": 1.0,
+    "interpretation": "Index overlap only; CSP bases change between folds, not electrode importance"
+  },
+  "selection_anova": {
+    "mean_index_jaccard": 0.5831549270957227,
+    "interpretation": "Index overlap only; CSP bases change between folds, not electrode importance"
+  },
+  "selection_l1": {
+    "mean_index_jaccard": 0.44628870974846924,
+    "interpretation": "Index overlap only; CSP bases change between folds, not electrode importance"
+  },
+  "selection_mi": {
+    "mean_index_jaccard": 0.12254966741553236,
+    "interpretation": "Index overlap only; CSP bases change between folds, not electrode importance"
+  },
+  "selection_model": {
+    "mean_index_jaccard": 0.21349720276639794,
+    "interpretation": "Index overlap only; CSP bases change between folds, not electrode importance"
+  },
+  "selection_none": {
+    "mean_index_jaccard": 1.0,
+    "interpretation": "Index overlap only; CSP bases change between folds, not electrode importance"
+  },
+  "tuning_default": {
+    "mean_index_jaccard": 1.0,
+    "interpretation": "Index overlap only; CSP bases change between folds, not electrode importance"
+  },
+  "tuning_nested": {
+    "mean_index_jaccard": 0.8359543632439099,
+    "interpretation": "Index overlap only; CSP bases change between folds, not electrode importance"
+  }
+}
