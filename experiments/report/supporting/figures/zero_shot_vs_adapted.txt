@@ -1,0 +1,1 @@
+Each adapted score is averaged over reproducible calibration repetitions.

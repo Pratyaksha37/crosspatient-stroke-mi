@@ -1,0 +1,95 @@
+{
+  "run_id": "db7121e295a236d9",
+  "patients": 47,
+  "methods": 17,
+  "patient_method_rows": 799,
+  "predictions": 31960,
+  "riemannian_mean_balanced_accuracy": 0.5180851063829788,
+  "feature_representation_summary": {
+    "features_csp": {
+      "mean": 0.5090425532,
+      "std": 0.0522393977
+    },
+    "features_fbcsp": {
+      "mean": 0.5037234043,
+      "std": 0.0758965836
+    },
+    "features_riemannian": {
+      "mean": 0.5180851064,
+      "std": 0.0668999349
+    }
+  },
+  "all_methods_same_subjects": true,
+  "heldout_in_training_violations": 0,
+  "duplicate_method_trial_predictions": 0,
+  "completion": {
+    "csp_lda": {
+      "complete": true,
+      "missing_subjects": []
+    },
+    "csp_logistic": {
+      "complete": true,
+      "missing_subjects": []
+    },
+    "csp_linear_svm": {
+      "complete": true,
+      "missing_subjects": []
+    },
+    "csp_rbf_svm": {
+      "complete": true,
+      "missing_subjects": []
+    },
+    "band_mu": {
+      "complete": true,
+      "missing_subjects": []
+    },
+    "band_beta": {
+      "complete": true,
+      "missing_subjects": []
+    },
+    "band_combined": {
+      "complete": true,
+      "missing_subjects": []
+    },
+    "features_csp": {
+      "complete": true,
+      "missing_subjects": []
+    },
+    "features_fbcsp": {
+      "complete": true,
+      "missing_subjects": []
+    },
+    "features_riemannian": {
+      "complete": true,
+      "missing_subjects": []
+    },
+    "selection_none": {
+      "complete": true,
+      "missing_subjects": []
+    },
+    "selection_anova": {
+      "complete": true,
+      "missing_subjects": []
+    },
+    "selection_mi": {
+      "complete": true,
+      "missing_subjects": []
+    },
+    "selection_l1": {
+      "complete": true,
+      "missing_subjects": []
+    },
+    "selection_model": {
+      "complete": true,
+      "missing_subjects": []
+    },
+    "tuning_default": {
+      "complete": true,
+      "missing_subjects": []
+    },
+    "tuning_nested": {
+      "complete": true,
+      "missing_subjects": []
+    }
+  }
+}

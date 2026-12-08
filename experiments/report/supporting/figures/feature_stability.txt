@@ -1,0 +1,1 @@
+Fold-pair coordinate/pattern similarity; CSP indices are not electrodes.

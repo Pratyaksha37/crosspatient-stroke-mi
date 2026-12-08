@@ -1,0 +1,1 @@
+Mean over patients; calibration trials are excluded from evaluation.

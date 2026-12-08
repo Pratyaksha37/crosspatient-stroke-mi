@@ -1,0 +1,38 @@
+{
+  "source": "official Figshare participants.tsv file 42345150",
+  "eligible_rows": 47,
+  "fields": [
+    "Participant_ID",
+    "Gender",
+    "Age",
+    "Duration",
+    "ParalysisSide",
+    "Handedness",
+    "IsFirstTime",
+    "StrokeLocation",
+    "NIHSS",
+    "MBI",
+    "mRS",
+    "subject"
+  ],
+  "paralysis_side_counts": {
+    "left": 25,
+    "right": 22
+  },
+  "missing_by_field": {
+    "Participant_ID": 0,
+    "Gender": 0,
+    "Age": 0,
+    "Duration": 0,
+    "ParalysisSide": 0,
+    "Handedness": 0,
+    "IsFirstTime": 0,
+    "StrokeLocation": 0,
+    "NIHSS": 0,
+    "MBI": 0,
+    "mRS": 0,
+    "subject": 0
+  },
+  "mapping": "left paralysis -> left-hand imagery affected; right paralysis -> right-hand imagery affected",
+  "caution": "Paralysis side is metadata, not inferred from EEG; hand-level observations remain repeated within patients."
+}

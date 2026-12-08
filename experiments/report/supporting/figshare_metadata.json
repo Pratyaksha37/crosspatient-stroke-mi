@@ -1,0 +1,236 @@
+{
+  "files": [
+    {
+      "id": 38516573,
+      "name": "dataset_description.json",
+      "size": 139,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/38516573",
+      "supplied_md5": "8854bd64db759e9bab35d64b6875d06c",
+      "computed_md5": "8854bd64db759e9bab35d64b6875d06c",
+      "mimetype": "application/json"
+    },
+    {
+      "id": 38516654,
+      "name": "edffile.zip",
+      "size": 462843633,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/38516654",
+      "supplied_md5": "aa4f96a0e8456f377f30d1ee8f41be40",
+      "computed_md5": "aa4f96a0e8456f377f30d1ee8f41be40",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 38516579,
+      "name": "participants.json",
+      "size": 2389,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/38516579",
+      "supplied_md5": "19ff0e65b74ada4e2df468a2509a22cb",
+      "computed_md5": "19ff0e65b74ada4e2df468a2509a22cb",
+      "mimetype": "application/json"
+    },
+    {
+      "id": 38516555,
+      "name": "sourcedata.zip",
+      "size": 1874824439,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/38516555",
+      "supplied_md5": "4336b1ddbde42f89edb82f513a5c0721",
+      "computed_md5": "4336b1ddbde42f89edb82f513a5c0721",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 38516585,
+      "name": "stimuli.zip",
+      "size": 3174875,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/38516585",
+      "supplied_md5": "6df5e1964cdbdff3e2b6b412f022a2c9",
+      "computed_md5": "6df5e1964cdbdff3e2b6b412f022a2c9",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 38516069,
+      "name": "task-motor-imagery_channels.tsv",
+      "size": 709,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/38516069",
+      "supplied_md5": "7cea7fafbea6c27a908a64e4f9e08308",
+      "computed_md5": "7cea7fafbea6c27a908a64e4f9e08308",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 38516072,
+      "name": "task-motor-imagery_coordsystem.json",
+      "size": 66,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/38516072",
+      "supplied_md5": "c0ddd76983c871f75724747797f62fa8",
+      "computed_md5": "c0ddd76983c871f75724747797f62fa8",
+      "mimetype": "application/json"
+    },
+    {
+      "id": 38516075,
+      "name": "task-motor-imagery_eeg.json",
+      "size": 569,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/38516075",
+      "supplied_md5": "1949b61d99b34801defd25d2530dc32e",
+      "computed_md5": "1949b61d99b34801defd25d2530dc32e",
+      "mimetype": "application/json"
+    },
+    {
+      "id": 38516078,
+      "name": "task-motor-imagery_electrodes.tsv",
+      "size": 761,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/38516078",
+      "supplied_md5": "803e56c5d8713a2e037cae49b46f2c5d",
+      "computed_md5": "803e56c5d8713a2e037cae49b46f2c5d",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 38516081,
+      "name": "task-motor-imagery_events.json",
+      "size": 806,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/38516081",
+      "supplied_md5": "3c4fec571862c8bfce41e4a54011d170",
+      "computed_md5": "3c4fec571862c8bfce41e4a54011d170",
+      "mimetype": "application/json"
+    },
+    {
+      "id": 38516084,
+      "name": "task-motor-imagery_events.tsv",
+      "size": 3732,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/38516084",
+      "supplied_md5": "f1c1f482471b90a7e067d9c502889647",
+      "computed_md5": "f1c1f482471b90a7e067d9c502889647",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 42305223,
+      "name": "README.md",
+      "size": 515,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/42305223",
+      "supplied_md5": "e39a8f87938e1b117f3b0a5ce989c37d",
+      "computed_md5": "e39a8f87938e1b117f3b0a5ce989c37d",
+      "mimetype": "text/plain"
+    },
+    {
+      "id": 42305226,
+      "name": "code.zip",
+      "size": 20811,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/42305226",
+      "supplied_md5": "a86d243337f57739b18cf0f74a240004",
+      "computed_md5": "a86d243337f57739b18cf0f74a240004",
+      "mimetype": "application/zip"
+    },
+    {
+      "id": 42345150,
+      "name": "participants.tsv",
+      "size": 3557,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/42345150",
+      "supplied_md5": "d82596d5309f7d207c760918e74d4553",
+      "computed_md5": "d82596d5309f7d207c760918e74d4553",
+      "mimetype": "text/plain"
+    }
+  ],
+  "folder_structure": {},
+  "authors": [
+    {
+      "id": 13990516,
+      "full_name": "Haijie Liu",
+      "first_name": "Haijie",
+      "last_name": "Liu",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 13946922,
+      "full_name": "Xiaodong Lv",
+      "first_name": "Xiaodong",
+      "last_name": "Lv",
+      "is_active": true,
+      "url_name": "Xiaodong_Lv",
+      "orcid_id": ""
+    }
+  ],
+  "custom_fields": [],
+  "figshare_url": "https://figshare.com/articles/dataset/EEG_datasets_of_stroke_patients/21679035",
+  "download_disabled": false,
+  "description": "<p>\u00a0</p>\n<p>This data set consists of electroencephalography (EEG) data from 50 (Subject1 \u2013 Subject50) participants with acute ischemic stroke aged between 30 and 77 years. The participants included 39 male and 11 female. The time after stroke ranged from 1 days to 30 days. 22 participants had right hemisphere hemiplegia and 28 participants had left hemisphere hemiplegia. All participants were originally right-handed.</p>\n<p>Each of the participants sat in front of a computer screen with an arm resting on a pillow on their lap or on a table and they carried out the instructions given on the computer screen. At the trial start, a picture with text description which was circulated with left right hand, were presented for 2s. We asked the participants to focus their mind on the hand motor imagery which was instructed, at the same time, the video of ipsilateral hand movement is displayed on the computer screen and lasts for 4s. Next, take a 2s break.</p>",
+  "funding": null,
+  "funding_list": [],
+  "version": 5,
+  "status": "public",
+  "size": 2340877001,
+  "created_date": "2023-09-14T04:30:51Z",
+  "modified_date": "2023-09-14T04:31:08Z",
+  "is_public": true,
+  "is_confidential": false,
+  "is_metadata_record": false,
+  "confidential_reason": "",
+  "metadata_reason": "",
+  "license": {
+    "value": 1,
+    "name": "CC BY 4.0",
+    "url": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "tags": [
+    "EEG data",
+    "stroke patients",
+    "motor imagery tasks"
+  ],
+  "keywords": [
+    "EEG data",
+    "stroke patients",
+    "motor imagery tasks"
+  ],
+  "categories": [
+    {
+      "id": 24748,
+      "title": "Neurosciences not elsewhere classified",
+      "parent_id": 24724,
+      "path": "/24457/24724/24748",
+      "source_id": "320999",
+      "taxonomy_id": 100
+    }
+  ],
+  "references": [],
+  "has_linked_file": false,
+  "citation": "Liu, Haijie; Lv, Xiaodong (2022). EEG datasets of stroke patients. figshare. Dataset. https://doi.org/10.6084/m9.figshare.21679035.v5",
+  "related_materials": [],
+  "is_embargoed": false,
+  "embargo_date": null,
+  "embargo_type": "file",
+  "embargo_title": "",
+  "embargo_reason": "",
+  "embargo_options": [],
+  "id": 21679035,
+  "title": "EEG datasets of stroke patients",
+  "doi": "10.6084/m9.figshare.21679035.v5",
+  "handle": "",
+  "url": "https://api.figshare.com/v2/articles/21679035",
+  "published_date": "2023-09-14T04:30:51Z",
+  "thumb": "",
+  "defined_type": 3,
+  "defined_type_name": "dataset",
+  "group_id": null,
+  "url_private_api": "https://api.figshare.com/v2/account/articles/21679035",
+  "url_public_api": "https://api.figshare.com/v2/articles/21679035",
+  "url_private_html": "https://figshare.com/account/articles/21679035",
+  "url_public_html": "https://figshare.com/articles/dataset/EEG_datasets_of_stroke_patients/21679035",
+  "timeline": {
+    "posted": "2023-09-14T04:30:51",
+    "firstOnline": "2022-12-07"
+  },
+  "resource_title": "",
+  "resource_doi": ""
+}

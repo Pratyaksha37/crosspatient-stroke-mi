@@ -1,0 +1,1 @@
+Probability calibrators were trained only on source-patient grouped out-of-fold predictions.

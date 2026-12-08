@@ -1,0 +1,11 @@
+{
+  "complete": true,
+  "calibration": "source-patient grouped out-of-fold only",
+  "methods": [
+    "uncalibrated",
+    "sigmoid",
+    "isotonic"
+  ],
+  "outer_target_labels_used_for_calibration": false,
+  "selective_threshold_status": "retrospective curves only; no clinically safe threshold claimed"
+}

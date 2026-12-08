@@ -1,0 +1,8 @@
+{
+  "startup": "passed",
+  "prediction_replay": "passed",
+  "patient_restriction": "held-out only",
+  "headings": [
+    "LEFT HAND"
+  ]
+}
