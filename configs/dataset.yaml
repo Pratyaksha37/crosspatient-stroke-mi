@@ -1,0 +1,5 @@
+name: Liu2024
+quick_subjects: 4
+exclude_subjects: [5, 15, 49]
+# Derived recordings documented in MOABB gh-1248. Never relax for cross-patient work.
+invalid_trials: drop

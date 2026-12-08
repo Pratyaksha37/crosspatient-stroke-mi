@@ -1,0 +1,15 @@
+seed: 20261121
+phase1_run: db7121e295a236d9
+primary_model: features_riemannian
+selected_features: 20
+calibration_per_class: [2, 4, 6]
+quick_patients: 4
+quick_repetitions: 2
+full_repetitions: 20
+quick_permutations: 20
+full_permutations: 1000
+bootstrap_replicates: 10000
+inner_splits: 3
+logistic_c: 1.0
+selective_coverages: [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0]
+

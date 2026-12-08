@@ -1,0 +1,27 @@
+# Environment
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.cache/
+.env
+.DS_Store
+
+# Patient / volunteer data and caches (never commit)
+/data/
+*.edf
+*.mat
+*.npz
+
+# Trained models, checkpoints and large intermediates
+*.joblib
+experiments/**/models/
+experiments/**/checkpoints/
+experiments/**/feature_cache/
+experiments/method_comparison/folds/
+experiments/logs/*
+
+# Local working notes
+prompt.md

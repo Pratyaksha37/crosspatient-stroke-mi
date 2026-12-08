@@ -1,0 +1,10 @@
+tmin: 0.0
+tmax: 4.0
+target_sfreq: 250.0
+filter_order: 4
+bands:
+  mu: [8.0, 13.0]
+  beta: [13.0, 30.0]
+  combined: [8.0, 30.0]
+filter_bank: [[8, 12], [12, 16], [16, 20], [20, 24], [24, 30]]
+# No second broad 0.5-40 Hz filter, re-reference, ICA, or baseline removal.

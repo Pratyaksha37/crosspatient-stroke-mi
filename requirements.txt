@@ -1,0 +1,15 @@
+moabb==1.2.0
+mne==1.8.0
+numpy==1.26.4
+scipy==1.13.1
+pandas==2.2.3
+scikit-learn==1.5.2
+pyriemann==0.7
+matplotlib==3.9.2
+seaborn==0.12.2
+streamlit==1.40.2
+pytest==8.3.3
+ruff==0.8.0
+PyYAML==6.0.2
+# Streamlit table serialization; later PyArrow wheels require NumPy 2.
+pyarrow==18.1.0
