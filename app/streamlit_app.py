@@ -1,18 +1,23 @@
 import json
 import os
+import sys
 from pathlib import Path
 
-import numpy as np
-import streamlit as st
-
-from app.components.adaptation_lab import adaptation_lab
-from app.components.performance_dashboard import performance_dashboard
-from app.components.prediction_panel import prediction_panel
-from app.components.signal_viewer import signal_viewer
-from app.components.virtual_hand import virtual_hand
-from src.evaluation.predictions import load_model, predict_trials
-
+# Hosted runners start Python inside app/; make the repository root importable.
 ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+import numpy as np  # noqa: E402
+import streamlit as st  # noqa: E402
+
+from app.components.adaptation_lab import adaptation_lab  # noqa: E402
+from app.components.findings import findings  # noqa: E402
+from app.components.performance_dashboard import performance_dashboard  # noqa: E402
+from app.components.prediction_panel import prediction_panel  # noqa: E402
+from app.components.signal_viewer import signal_viewer  # noqa: E402
+from app.components.virtual_hand import virtual_hand  # noqa: E402
+from src.evaluation.predictions import load_model, predict_trials  # noqa: E402
 
 st.set_page_config(page_title="Motor imagery research", page_icon="🧠", layout="wide")
 st.title("Motor imagery · Research replay")
@@ -41,8 +46,21 @@ def _is_run(p: Path) -> bool:
 results_dir = Path(os.environ.get("BCI_RESULTS_DIR", ROOT / "experiments/method_comparison"))
 runs = [results_dir] if _is_run(results_dir) else sorted(p for p in results_dir.glob("*") if _is_run(p))
 if not runs:
-    st.info("No trained models available. Run the command below once, then refresh.")
-    st.code("python -m src.experiments.run_all --mode quick --synthetic")
+    # Results-only mode: patient EEG and trained models are never published, so a hosted
+    # copy shows the measured findings from committed result files.
+    st.info(
+        "Results-only view. Trial replay and the virtual hand need the local patient data and "
+        "trained models, which are not published. See the README to reproduce them locally."
+    )
+    overview, comparison, calibration = st.tabs(
+        ["Findings", "Method comparison", "Patient Adaptation Laboratory"]
+    )
+    with overview:
+        findings(ROOT)
+    with comparison:
+        performance_dashboard(results_dir)
+    with calibration:
+        adaptation_lab(ROOT)
     st.stop()
 run = st.sidebar.selectbox("Saved experiment", runs, format_func=lambda p: p.name)
 manifest = json.loads((run / "manifest.json").read_text())
@@ -70,9 +88,12 @@ index = st.sidebar.selectbox(
     format_func=lambda i: f"Trial {int(np.where(available == i)[0][0])+1}",
 )
 st.sidebar.caption("Only the model's held-out patient can be replayed.")
-dashboard, explorer, feedback, adaptation = st.tabs(
-    ["Study overview", "EEG explorer", "Prediction & feedback", "Patient Adaptation Laboratory"]
+overview, dashboard, explorer, feedback, adaptation = st.tabs(
+    ["Findings", "Study overview", "EEG explorer", "Prediction & feedback",
+     "Patient Adaptation Laboratory"]
 )
+with overview:
+    findings(ROOT)
 with dashboard:
     st.write(
         "Research question: can EEG models trained on other patients decode left/right motor imagery for an unseen patient?"
